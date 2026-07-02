@@ -1,0 +1,2421 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>London Bakers & Sweets</title>
+    <link rel="icon" href="assets/logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href=" https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+</head>
+<style>
+    body {
+        margin: 0px;
+        padding: 0px;
+        background: #f8f4ee;
+        font-family: 'Segoe UI', sans-serif;
+
+    }
+
+    .navbar {
+        position: sticky;
+        top: 0;
+    }
+
+    .top-nav {
+        background: #fffbfbd2;
+        border-radius: 25px;
+        margin-top: 10px;
+
+        box-shadow: 0px 3px 20px #f0da6267;
+
+    }
+
+    .logo-text1 {
+        font-weight: 650;
+        font-family: "Baskervville", serif;
+        font-optical-sizing: auto;
+        font-style: normal;
+        font-size: 17px;
+
+
+
+    }
+
+    .logo-text2 {
+        font-size: 10px;
+        color: rgba(87, 66, 66, 0.801);
+        line-height: 2px;
+        font-family: "Montserrat", sans-serif;
+        font-optical-sizing: auto;
+        font-style: normal;
+        letter-spacing: 3px;
+
+
+
+    }
+
+    .sparkle {
+        border: 2px solid rgb(253, 226, 230);
+        border-radius: 25px;
+        background-color: rgb(247, 244, 239);
+        box-shadow: 0px 3px 20px #f0da6267;
+    }
+
+    .hero-button1 {
+        background-color: rgb(68, 22, 4);
+        width: 150px;
+        border-radius: 30px;
+        transition-duration: 0.3s;
+    }
+
+    .hero-button1:hover {
+        transform: scale(1.05);
+    }
+
+    .hero-button1 a {
+        text-decoration: none;
+        font-weight: bold;
+
+    }
+
+    .hero-button2 a {
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 15px;
+
+    }
+
+    .hero-button2 {
+        width: 160px;
+        border-radius: 30px;
+        background-color: rgb(247, 244, 239);
+        border: 1px solid wheat;
+    }
+
+    .hero-button2:hover {
+        background-color: rgba(219, 164, 196, 0.575);
+
+    }
+
+    @media (max-width:435px) {
+        .hero-button1 {
+            width: 100px;
+            padding: 3px;
+        }
+
+        .hero-button1 a {
+            font-size: 10px;
+        }
+
+        .hero-button2 {
+            width: 100px;
+            padding: 3px;
+        }
+
+        .hero-button2 a {
+            font-size: 10px;
+        }
+    }
+
+    .yeartext span {
+        font-family: "Montserrat", sans-serif;
+        font-optical-sizing: auto;
+        font-style: normal;
+        font-weight: 520;
+        color: rgb(44, 33, 33);
+        font-size: small;
+        letter-spacing: 2px;
+
+    }
+
+    .hero-content1 h1 {
+        font-family: "Cormorant Garamond", serif;
+        font-optical-sizing: auto;
+        font-style: normal;
+        font-weight: bold;
+        font-size: 79px;
+        color: rgb(68, 22, 4);
+        line-height: 78px;
+
+    }
+
+    .hero-content1 span {
+        color: rgb(211, 163, 31);
+    }
+
+    .hero-content2 p {
+        line-height: 28px;
+        font-size: 18px;
+    }
+
+    @media (max-width:521px) {
+        .yeartext span {
+            font-size: 10px;
+        }
+
+    }
+
+    @media (max-width:455px) {
+        .yeartext span {
+            font-size: 7px;
+        }
+
+    }
+
+    @media (max-width:455px) {
+        .hero-content1 h1 {
+            font-weight: 600;
+            font-size: 33px !important;
+            line-height: 35px !important;
+            margin-top: 2px;
+
+        }
+
+        .hero-content2 p {
+            font-size: 13px !important;
+            line-height: 20px !important;
+        }
+    }
+
+    @media (max-width:388px) {
+        .yeartext span {
+            font-size: 5px;
+        }
+
+    }
+
+    @media (max-width:650px) {
+        .hero-content1 h1 {
+            font-size: 50px;
+            line-height: 50px;
+        }
+
+        .hero-content2 p {
+            font-size: 16px;
+            line-height: 24px;
+        }
+
+        .end h5 {
+            font-size: 18px !important;
+        }
+
+        .end span {
+            font-size: 20px !important;
+        }
+
+        .end p {
+            font-size: 9px;
+        }
+
+        .quality-text h1 {
+            font-size: 35px !important;
+        }
+
+        .quality-text h6 {
+            font-size: 16px;
+        }
+    }
+
+    .end {
+        line-height: 5px;
+        font-size: 13px;
+        color: rgba(68, 22, 4, 0.877);
+
+    }
+
+    .end h5 {
+        font-family: serif;
+        font-size: 25px;
+        font-weight: bold;
+        color: rgb(211, 163, 31);
+    }
+
+    .end span {
+        font-size: 30px;
+    }
+
+    .guest h5 {
+        font-size: 23px;
+    }
+
+    .hero-img img {
+        width: 600px;
+        height: 650px;
+        border-radius: 40px;
+
+    }
+
+    @media (max-width:700px) {
+        .hero-img img {
+            width: 480px;
+            height: 480px;
+            margin: 0px;
+        }
+
+
+    }
+
+    @media (max-width:590px) {
+        .hero-img img {
+            width: 370px;
+            height: 370px;
+            margin: 0px;
+
+
+        }
+
+    }
+
+    @media (max-width:450px) {
+        .hero-img img {
+            width: 300px;
+            height: 300px;
+            margin: 0px;
+        }
+
+
+    }
+
+    .theme {
+        transition-duration: 0.3s;
+        border-radius: 50px;
+    }
+
+    .theme:hover {
+        background-color: rgba(219, 164, 196, 0.575);
+
+    }
+
+    .cart {
+        transition-duration: 0.3s;
+        border-radius: 50px;
+
+    }
+
+    .cart:hover {
+        background-color: rgba(219, 164, 196, 0.575);
+
+    }
+
+    .nav-link {
+        text-decoration: none;
+        transition-duration: 0.3s;
+        font-weight: 600;
+
+    }
+
+    .nav-link:hover {
+        color: rgb(70, 11, 11);
+        text-decoration: underline;
+        text-decoration-color: rgb(211, 163, 31);
+        text-underline-offset: 8px;
+
+    }
+
+    .quality-text h1 {
+        font-family: serif;
+        font-weight: bolder;
+        font-size: 50px;
+        color: #38200c;
+    }
+
+    .quality-text h6 {
+        color: #c77739;
+        letter-spacing: 3px;
+    }
+
+    .quality-card p {
+        color: #69513f;
+    }
+
+    .quality-cards h5 {
+        font-family: serif;
+        font-weight: bold;
+        color: #38200c;
+    }
+
+    .quality-cards i {
+        background-color: #c77639f5;
+        border-radius: 50px;
+        color: black;
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+
+    }
+
+    .quality-card {
+        background-color: white;
+        border: 1px solid #e9dfd8de;
+        border-radius: 15px;
+        transition-duration: 0.6s;
+        box-shadow: 0px 3px 20px #f0da6267;
+
+    }
+
+
+
+    .quality {
+        padding-top: 40px;
+        background-color: #fcf6ef;
+
+    }
+
+    .quality-card:hover {
+
+        transform: translateY(-10px);
+    }
+
+    .navbar {
+        position: fixed;
+        width: 93%;
+        height: 80px;
+        z-index: 900;
+        margin-left: 0px;
+
+
+    }
+
+    .hero {
+        position: relative;
+
+
+
+    }
+
+
+    * {
+        padding: 0px;
+        margin: 0px;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+        background: #f8f4ee;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .about-section {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        background: #f8f4ee;
+    }
+
+
+    .image-wrapper {
+        position: relative;
+    }
+
+    .bakery-img {
+        width: 100%;
+        border-radius: 30px;
+        object-fit: cover;
+    }
+
+
+    .year-card {
+        position: absolute;
+        right: -30px;
+        bottom: -20px;
+        backdrop-filter: blur(15px);
+        width: 160px;
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    .year-card h2 {
+        color: #cc8a28;
+        font-weight: 700;
+        margin-bottom: 5px;
+    }
+
+    .year-card p {
+        font-size: 13px;
+        color: #3d3b3b;
+        margin: 0;
+    }
+
+
+    .about-tag {
+        color: #c79b49;
+        font-size: 12px;
+        letter-spacing: 3px;
+        font-weight: 700;
+        margin-bottom: 15px;
+    }
+
+    .main-heading {
+        font-size: 3rem;
+        font-weight: 700;
+        color: #3d2418;
+        line-height: 1.2;
+        margin-bottom: 20px;
+    }
+
+    .main-heading span {
+        color: #d39b46;
+        font-style: italic;
+    }
+
+    .description {
+        color: #666;
+        line-height: 1.8;
+        margin-bottom: 20px;
+    }
+
+    .info-card {
+        background: #fff;
+        border: 1px solid #e8ddd0;
+        border-radius: 20px;
+        padding: 20px;
+        box-shadow: 0px 3px 20px #f0da6267;
+    }
+
+    .info-card h6 {
+        color: #c79b49;
+        font-weight: 700;
+        margin-bottom: 15px;
+    }
+
+    .info-card p {
+        color: #666;
+        font-size: 14px;
+        margin: 0;
+    }
+
+    @media(max-width:992px) {
+
+        .main-heading {
+            font-size: 2.3rem;
+        }
+
+        .year-card {
+            right: 10px;
+            bottom: 10px;
+        }
+    }
+
+    @media(max-width:576px) {
+
+        .main-heading {
+            font-size: 1.8rem;
+        }
+
+        .description {
+            font-size: 12px;
+        }
+
+        .year-card {
+            width: 140px;
+            padding: 15px;
+        }
+
+        .year-card h2 {
+            font-size: 24px;
+        }
+
+        .year-card p {
+            font-size: 11px;
+        }
+    }
+
+    .info-section {
+
+        padding: 40px 20px;
+        background: #f8f4ee;
+    }
+
+    .custom-card {
+        background: #fff;
+        border-radius: 25px;
+
+
+        box-shadow: 0px 3px 20px #f0da6267;
+
+    }
+
+    .custom-card h3 {
+        font-size: 24px;
+        font-weight: 550;
+        color: #574134;
+        margin-bottom: 25px;
+        font-family: serif;
+    }
+
+    .event-item {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-bottom: 18px;
+    }
+
+    .date-badge {
+        background: #f7e7c8;
+        color: #c78a28;
+        font-weight: 600;
+        font-size: 13px;
+        padding: 4px 8px;
+        border-radius: 20px;
+        min-width: 65px;
+        text-align: center;
+    }
+
+    .date-badge1 {
+        padding: 2px 6px;
+        color: #c78a28;
+        font-weight: 600;
+        font-size: 16px;
+        min-width: 65px;
+        text-align: center;
+    }
+
+    .event-text {
+        color: #6d6258;
+        font-size: 13px;
+
+    }
+
+    .award-list {
+        list-style: none;
+        padding-left: 0;
+    }
+
+    .award-list li {
+
+        color: #4f4740;
+    }
+
+    .award-list li::before {
+        content: "•";
+        color: #d89b34;
+        font-size: 16px;
+        margin-right: 10px;
+    }
+
+    @media (max-width:768px) {
+
+        .custom-card {
+            padding: 25px;
+        }
+
+        .custom-card h3 {
+            font-size: 24px;
+        }
+
+        .event-item {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+    }
+
+    .calender-icon {
+        color: #b88c13ee;
+        font-size: 20px;
+    }
+
+    .award-icon {
+        color: #b88c13ec;
+        font-size: 20px;
+    }
+
+    .sweet {
+        width: 90%;
+        max-width: 1400px;
+        margin: auto;
+    }
+
+    .sweet-section {
+        padding: 100px 0;
+    }
+
+    .section-heading span {
+        color: #d4aa1e;
+        letter-spacing: 3px;
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+    .section-heading h1 {
+        font-size: 65px;
+        color: #333;
+        margin: 20px 0;
+        line-height: 1.2;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+
+    .section-heading p {
+        color: #7d7d7d;
+        font-size: 20px;
+        margin-bottom: 60px;
+    }
+
+    .products {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 15px;
+    }
+
+    .card {
+        background: #fff;
+        border-radius: 30px;
+        overflow: hidden;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, .08);
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        margin: auto;
+        max-width: 300px;
+    }
+
+    .image-box {
+        position: relative;
+    }
+
+    .image-box img {
+        width: 100%;
+        height: 350px;
+        object-fit: cover;
+        display: block;
+
+    }
+
+    .rating {
+        position: absolute;
+        top: 15px;
+        left: 15px;
+        background: white;
+        padding: 7px 15px;
+        border-radius: 20px;
+    }
+
+    .weight {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        background: white;
+        padding: 7px 15px;
+        border-radius: 20px;
+    }
+
+    .content {
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+    }
+
+    .content h3 {
+        font-size: 20px;
+        color: #333;
+        font-family: 'playfair Display', serif;
+    }
+
+    .content p {
+        color: #777;
+        margin: 15px 0;
+        line-height: 1.7;
+        min-height: 90px;
+    }
+
+    .content a {
+        text-decoration: none;
+        color: #8a8490;
+        font-size: 13px;
+        letter-spacing: 2px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+
+    .bottom {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: auto;
+    }
+
+    .bottom h2 {
+        color: #333;
+        font-family: "Playfair Display";
+    }
+
+    .bottom button {
+        background: #290a03;
+        color: white;
+        border: none;
+        padding: 14px 30px;
+        border-radius: 40px;
+        cursor: pointer;
+    }
+
+    .ingredients {
+        display: none;
+        color: #666;
+        font-size: 14px;
+        margin-top: 10px;
+        line-height: 1.5;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .bottom h3 {
+        font-weight: bold;
+        font-size: 22px;
+    }
+
+
+    @media(max-width:992px) {
+
+        .products {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .section-heading h1 {
+            font-size: 50px;
+        }
+
+        .bottom h3 {
+            font-size: 18px;
+        }
+
+        .s-head {
+            font-size: 45px !important;
+        }
+
+        .review-text {
+            font-size: 18px !important;
+        }
+
+        .tes h1 {
+            font-size: 45px !important;
+        }
+    }
+
+    @media(max-width:768px) {
+
+        .products {
+            grid-template-columns: 1fr;
+        }
+
+        .section-heading h1 {
+            font-size: 38px;
+            font-family: 'playfair Display';
+        }
+
+        .section-heading p {
+            font-size: 17px;
+        }
+
+        .bottom h3 {
+            font-size: 18px;
+        }
+
+
+    }
+
+    .section-heading {
+        display: grid;
+        grid-template-columns: 1fr;
+        margin-bottom: 60px;
+    }
+
+
+    .description-row {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        align-items: center;
+        gap: 20px;
+        margin-top: 15px;
+    }
+
+    .description-row p {
+        margin: 0;
+    }
+
+    .line {
+        width: 100%;
+        height: 1px;
+        background: #ccc;
+    }
+
+    .span {
+        font-family: 'Playfair Display' serif;
+    }
+
+    .view-btn {
+        color: #808080;
+        text-decoration: none;
+        font-weight: bold;
+        transition: color 0.3;
+    }
+
+    .card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        box-shadow: 0px 3px 20px #f0da6267;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        cursor: pointer;
+    }
+
+    .testimonial-section {
+        padding: 80px 0;
+    }
+
+    .tes p {
+        letter-spacing: 3px;
+        color: #c68a2e;
+    }
+
+    .tes h1 {
+        font-family: serif;
+        font-weight: bold;
+        font-size: 60px;
+    }
+
+    .testimonial-card {
+        background-color: white;
+        border-radius: 40px;
+        padding: 70px 80px 100px;
+        position: relative;
+        box-shadow: 0px 3px 20px #f0da6267;
+    }
+
+    .quote-icon {
+        font-size: 60px;
+        color: #d2b48c;
+    }
+
+    .star {
+        color: #c68a2e;
+        letter-spacing: 4px;
+        font-size: 18px;
+    }
+
+    .review-text {
+        font-family: Georgia, serif;
+        font-size: 40px;
+        font-style: italic;
+        line-height: 1.6;
+        color: #222;
+        margin: 40px 0;
+    }
+
+    .profile img {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    .profile h5 {
+        margin-bottom: 0;
+        font-weight: 600;
+
+    }
+
+    .profile p {
+        color: gray;
+        font-size: 15px;
+    }
+
+    .carousel-indicators {
+        position: relative;
+        margin-top: 40px;
+    }
+
+    .carousel-indicators [data-bs-target] {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background-color: #d3d3d3;
+
+    }
+
+    .carousel-indicators .active {
+        width: 35px;
+        border-radius: 10px;
+        background-color: #c68a2e;
+    }
+
+    .bottom-controls {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        margin-top: 25px;
+    }
+
+    .arrow-btn {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        border: 1px solid #ddd;
+        background-color: white;
+
+    }
+
+    .arrow-btn:hover {
+        background-color: rgba(236, 161, 161, 0.382);
+
+    }
+
+    .contact-box {
+        background-color: white;
+        border-radius: 25px;
+        padding: 40px;
+        box-shadow: 0px 3px 20px #f0da6267;
+    }
+    .contact-box2{
+          background-color: white;
+        padding: 30px;
+        box-shadow: 0px 3px 20px #f0da6267;
+        height: 300px;
+         border-radius: 25px;
+
+
+    }
+    .contact-box2 h6{
+        font-size: 14px;
+    }
+        .contact-box2 p{
+        font-size: 11px;
+    }
+
+
+    .icon-circle {
+        width: 45px;
+        height: 45px;
+        background-color: #c77739;
+        color: #2d1b17;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 22px;
+
+    }
+
+    .social-icons {
+        width: 50px;
+        height: 50px;
+        border: 1px solid lightgray;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-decoration: none;
+        color: black
+    }
+
+    .send-btn {
+        background-color: #2d1b17;
+        color: white;
+        border: none;
+        border-radius: 40px;
+        padding: 12px 35px;
+    }
+
+    input,
+    textarea {
+        border-radius: 30px !important;
+    }
+
+    footer {
+        background-color: #2d1b17;
+    }
+
+    footer p i {
+        gap: 5px;
+    }
+
+    footer h5 {
+        font-family: serif;
+    }
+
+    footer input {
+        background-color: white;
+    }
+
+    .logo img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .bakeryname {
+        font-weight: bold;
+        font-size: 25px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+
+    small {
+        letter-spacing: 2px;
+    }
+
+    li {
+        margin-top: 10px;
+    }
+
+    .f-head {
+        letter-spacing: 3px;
+        color: #c77739;
+    }
+
+    .s-head {
+        font-family: serif;
+        font-weight: bold;
+        font-size: 60px;
+    }
+
+    .line-tag {
+        border: none;
+        border-top: 1px solid #ccc;
+        margin: 20px 0;
+    }
+
+    .inp {
+        background-color: #644741a9;
+        color: white
+    }
+
+    .inp::placeholder {
+        color: white;
+    }
+
+    .s-head1 {
+        font-family: serif;
+        font-weight: bold;
+    }
+
+    .dark-theme {
+        background-color: #3b2f2f;
+        color: #f5f5dc;
+        transition: all 0.3s ease;
+    }
+
+    .dark-theme body {
+        background: #3b2f2f !important;
+    }
+
+    .dark-theme .dark {
+        color: #fff !important;
+    }
+
+    .dark-theme .dark3 {
+        color: #290a03 !important;
+    }
+
+    .dark-theme .dark1 {
+        color: #c2c1c1 !important;
+    }
+
+    .dark-theme .about-section {
+        background: #3b2f2f !important;
+    }
+
+    .dark-theme .quality {
+        background: #3b2f2f !important;
+    }
+
+    .dark-theme .info-section {
+        background: #3b2f2f !important;
+    }
+
+    .dark-theme .dark2 {
+        background: #3b2f2f !important;
+    }
+
+    .dark-theme .quality-card {
+        background: #3b2f2f !important;
+    }
+
+    .dark-theme .info-card {
+        background: #3b2f2f !important;
+    }
+
+    .dark-theme .custom-card {
+        background: #3b2f2f !important;
+    }
+
+    .dark-theme .card {
+        background: #3b2f2f !important;
+    }
+
+    .dark-theme .testimonial-card {
+        background: #3b2f2f !important;
+    }
+
+    .dark-theme .contact-card {
+        background: #3b2f2f !important;
+    }
+
+    .dark-theme .contact-box {
+        background: #3b2f2f !important;
+    }
+
+    .dark-theme footer {
+        background-color: #5c3d0e;
+    }
+
+    .dark-theme .rating {
+        background-color: rgba(87, 83, 83, 0.795);
+        color: white;
+    }
+
+    .dark-theme .weight {
+        background-color: rgb(87, 83, 83, 0.795);
+        color: white;
+    }
+
+    .dark-theme .btn {
+        background-color: #c68a2e;
+        color: #290a03;
+    }
+
+    .dark-theme .hero-button1 {
+        background-color: #c68a2e;
+        color: #290a03;
+    }
+</style>
+
+<body>
+    <header class="ms-lg-5">
+
+
+        <nav class="navbar navbar-expand-lg top-nav dark2 bg-body">
+            <div class="container-fluid">
+
+                <a class="navbar-brand logo dark" href="#">
+                    <img src="assets/logo.png" alt="" style="height: 45px; margin-left: 20px;">
+                </a>
+                <a class="navbar-brand logo-text dark " href="#">
+                    <h5 class="logo-text1">London Bakers</h5>
+                    <h6 class="logo-text2 dark1">& SWEETS</h6>
+                </a>
+                <button class="navbar-toggler dark dark2 " type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon dark"></span>
+                </button>
+                <div class="collapse navbar-collapse bg-body dark2" id="navbarNavDropdown">
+                    <ul class="navbar-nav ms-auto  ">
+                        <li class="nav-item">
+                            <a class="nav-link ms-2 dark" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link ms-2 dark" href="#about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link ms-2 dark" href="#sweets">Sweets</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link ms-2 dark" href="#bakery">Bakery</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link ms-2 dark" href="#gift-hampers">Gift Hampers</a>
+                        </li>
+                        <li class="nav-item me-lg-5">
+                            <a class="nav-link me-5 ms-2 dark" href="#contact">Contact</a>
+                        </li>
+                        <li class="nav-item dropdown ms-lg-5 dark">
+                            <a class="nav-link dropdown-toggle theme ms-lg-5" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="fa-regular fa-sun dark" style="color: rgb(18, 18, 18);"></i>
+                            </a>
+                            <ul class="dropdown-menu dark">
+                                <li>
+                                    <a class="dropdown-item  " id="darkTheme" href="#"><i class="fa-solid fa-moon"
+                                            style="color: rgb(18, 18, 18);"></i> Dark</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item  " id="lightTheme" href="#">☀ Light</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dark">
+                            <a class="nav-link me-4 cart dark position-relative" href="cart.html"><i
+                                    class="fa-solid fa-cart-shopping dark" style="color: rgb(18, 18, 18);"></i>
+                                <span id="cart-count"
+                                    class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                                    0
+                                </span></a>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+
+        </nav>
+
+        <div class="container-fluid mt-5 mb-5 hero-content " id="home">
+            <div class="row">
+                <div class="col-lg-6 mt-5 ">
+                    <div class="mt-5 yeartext dark3">
+                        <span class="sparkle pe-4 ps-2 pt-1 pb-1 dark3">
+                            <i class="fa-solid fa-bolt" style="color: rgb(236, 196, 50);"></i>
+                            LONDON'S FINEST PATISSERIE . EST.1998
+                        </span>
+                    </div>
+                    <div class="hero-content1 mt-lg-5 mt-md-5 mt-sm-4 ">
+                        <h1 class="dark">Freshly Baked <br> <span class="dark5"><i>Happiness</i></span> <br> Delivered
+                            Daily</h1>
+                    </div>
+                    <div class="hero-content2 mt-4 mb-4 dark">
+                        <p>From sun-kissed sourdough to gold-leafed truffles — every creation is hand-crafted at
+                            dawn by our master pâtissiers and delivered to your door before noon.</p>
+                    </div>
+                    <div class="row">
+                        <div
+                            class="col-lg-5  col-md-5 col-sm-5 hero-button1  p-lg-3 p-md-3 text-center ps-md-4 ps-lg-4 pe-lg-3 pe-md-3 ms-2">
+                            <a href="#sweets" class="text-white">Shop Now <i class=" fa-solid fa-arrow-right "
+                                    style="color: rgb(255, 255, 255);"></i></a>
+
+                        </div>
+                        <div class="col-lg-5  col-md-5 col-sm-5  col-xs-5  hero-button2 text-center p-lg-3
+                        p-md-3 ms-3">
+                            <a href="#bakery" class="text-black  ">Explore Products</a>
+
+                        </div>
+                    </div>
+                    <div class=" row end mt-5">
+                        <div class="col-lg-3 col-md-3 col-sm-3 dark1 ">
+                            <h5>25+</h5>
+                            <p>YEARS OF CRAFT</p>
+                        </div>
+
+                        <div class="col-lg-3 col-md-3 col-sm-3 guest dark1">
+                            <h5>1<span>8</span>0<span>k</span></h5>
+                            <p> HAPPY GUESTS</p>
+                        </div>
+
+                        <div class="col-lg-3 col-md-3 col-sm-3 dark1">
+                            <h5>4.9 <i class="fa-solid fa-star"></i></h5>
+                            <p>AVG.RATING</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class=" col-lg-6 hero-img mt-5">
+
+                    <img src="assets/hero-bakery.jpg" alt="Cake" class="mt-5">
+
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="quality  mb-5">
+        <div class=" container-fluid  quality ">
+            <div class="quality-text  text-center ">
+                <h6>WHY CHOOSE US</h6>
+                <h1 class="dark">The London Bakers Promise</h1>
+                <p class="dark1">Five pillars that have defined our craft for over two decades</p>
+            </div>
+            <div class="quality-cards ps-lg-5 ps-md-5 ">
+                <div class="row ps-lg-5 ps-md-5 p-2">
+                    <div
+                        class="col-lg-2 col-md-3 col-sm-10 quality-card  p-4 ps-4 mt-5 me-lg-4 me-md-4 ms-lg-2 ms-md-2">
+                        <i class="fa-solid fa-leaf pt-3 mb-3"></i>
+                        <h5 class="dark">Fresh Ingredients</h5>
+                        <p class="dark1">Sourced daily from organic farms across the British countryside.</p>
+                    </div>
+                    <div
+                        class="col-lg-2  col-md-3 col-sm-10 quality-card p-4 ps-4 mt-5 me-lg-4 me-md-4 ms-lg-2 ms-md-2">
+                        <i class="fa-solid fa-web-awesome pt-3 mb-3"></i>
+                        <h5 class="dark">Premium Quality</h5>
+                        <p class="dark1">Crafted by award-winning pâtissiers using heritage French techniques.</p>
+                    </div>
+                    <div
+                        class="col-lg-2 col-md-3 col-sm-10 quality-card p-4 ps-4  mt-5 me-lg-4 me-md-4 ms-lg-2 ms-md-2">
+                        <i class="fa-regular fa-truck pt-3 mb-3 "></i>
+                        <h5 class="dark">Fast Delivery</h5>
+                        <p class="dark1">Baked at dawn, hand-delivered to your door before noon, citywide..</p>
+                    </div>
+                    <div class="col-lg-2 col-md-3 col-sm-10 quality-card p-4 ps-4 mt-5 me-lg-4 me-md-4 ms-lg-2 ms-md-2">
+                        <i class="fa-solid fa-shield-halved  pt-3 mb-3  "></i>
+                        <h5 class="dark">Hygienic Preparation</h5>
+                        <p class="dark1">ISO-certified kitchens with daily quality and safety audits.</p>
+                    </div>
+                    <div class="col-lg-2 col-md-3 col-sm-10 quality-card p-4 ps-4 mt-5">
+                        <i class="fa-regular fa-heart pt-3 mb-3"></i>
+                        <h5 class="dark">Customer Love</h5>
+                        <p class="dark1">A 4.9-star promise — backed by 180,000 satisfied guests and counting.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="about-section py-5" id="about">
+        <div class="container">
+
+            <div class="row align-items-center ">
+                <div class="col-lg-5 ">
+                    <div class="image-wrapper">
+                        <img src="assets/bakery-2.jpg" alt="Bakery Bread" class="img-fluid bakery-img">
+
+                        <div class="year-card">
+                            <h2>25+</h2>
+                            <p>
+                                Years perfecting our craft in the heart of London
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-5 ms-lg-4">
+
+                    <p class="about-tag">ABOUT US</p>
+
+                    <h1 class="main-heading dark">
+                        A Quarter Century of
+                        <span>Sweet</span>
+                        Mastery
+                    </h1>
+
+                    <p class="description dark1">
+                        London Bakers & Sweets began in a small Shoreditch oven in
+                        1998 with one simple idea — that every loaf, every truffle,
+                        every croissant should taste like it was made for someone
+                        you love. Today, our master bakers carry that promise into
+                        every bake.
+                    </p>
+
+                    <div class="row g-3 mt-3">
+
+                        <div class=" col-lg-6 col-md-6 col-sm-11">
+
+                            <div class="info-card">
+
+                                <h6 class="dark5">◎ MISSION</h6>
+
+                                <p class="dark1">
+                                    To bring artisan-grade pâtisserie to every table,
+                                    without compromise on craft or kindness.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class=" col-lg-6 col-md-6 col-sm-11">
+
+                            <div class="info-card">
+
+                                <h6 class="dark5">◎ VISION</h6>
+
+                                <p class="dark1">
+                                    To be the most beloved patisserie in the world —
+                                    one freshly baked moment at a time.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <section class="info-section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-12">
+                    <div class="custom-card p-3 dark">
+                        <h3 class="dark"><i class="fa-regular fa-calendar calender-icon"></i> Past Events</h3>
+
+                        <div class="event-item">
+                            <span class="date-badge1 ">2023</span>
+                            <span class="event-text dark1">
+                                London Food Festival — Best Patisserie
+                            </span>
+                        </div>
+
+                        <div class="event-item">
+                            <span class="date-badge1 ">2022</span>
+                            <span class="event-text dark1">
+                                Royal Charity Bake — £200k raised
+                            </span>
+                        </div>
+
+                        <div class="event-item">
+                            <span class="date-badge1 ">2021</span>
+                            <span class="event-text dark1">
+                                Featured in Vogue UK 'Edible Art'
+                            </span>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <div class="col-lg-4 col-md-12">
+                    <div class="custom-card p-3">
+                        <h3 class="dark"><i class="fa-regular fa-calendar calender-icon"></i> Upcoming Events</h3>
+
+                        <div class="event-item">
+                            <span class="date-badge ">AUG 12</span>
+                            <span class="event-text dark1">
+                                Macaron Masterclass at Mayfair
+                            </span>
+                        </div>
+
+                        <div class="event-item">
+                            <span class="date-badge ">SEP 03</span>
+                            <span class="event-text dark1">
+                                Autumn Collection Launch Night
+                            </span>
+                        </div>
+
+                        <div class="event-item">
+                            <span class="date-badge ">OCT 20</span>
+                            <span class="event-text dark1">
+                                Pop-up at Borough Market
+                            </span>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <div class="col-lg-4 col-md-12">
+                    <div class="custom-card p-3">
+                        <h3 class="dark"><i class="fa-solid fa-award award-icon "></i> Awards</h3>
+
+                        <ul class="award-list dark1">
+                            <li class="dark1">Michelin Recognized</li>
+                            <li class="dark1">World Pastry Cup 2022</li>
+                            <li class="dark1">Best Bakery UK '23</li>
+                            <li class="dark1">Queen's Award 2024</li>
+                        </ul>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="sweet-section" id="sweets">
+        <div class="container sweet">
+
+            <div class="section-heading">
+                <span class="">SWEETS COLLECTION</span>
+                <h1 class="dark">Decadent Sweets,<br> Hand-Crafted Daily</h1>
+
+
+                <div class="description-row dark1">
+                    <p>From velvet truffles to Parisian macarons — desserts to remember.</p>
+                    <div class="line"></div>
+                </div>
+            </div>
+
+            <div class="products">
+
+                <div class="card">
+                    <div class="image-box">
+                        <span class="rating">⭐ 4.9</span>
+                        <span class="weight">150 g</span>
+                        <img src="assets/sweet-1.jpg">
+                    </div>
+
+                    <div class="content">
+                        <h3 class="dark">Belgian Chocolate Truffle</h3>
+
+                        <p class="dark1">
+                            Velvety dark chocolate ganache layered over a hazelnut praline base.
+                        </p>
+                        <div></div>
+
+                        <a href="#" class="view-btn" onclick="toggleDetails(event, this)">VIEW DETAILS</a>
+                        <p class="ingredients dark1">
+                            Ingredients: Belgian dark chocolate (70%), cream, butter, hazelnut, sugar, gold leaf
+
+                            Nutrition: 420 kcal · 28g fat · 32g carbs · 6g protein
+                        </p>
+
+
+                        <hr>
+
+
+                        <div class="bottom">
+                            <h3 class="dark">$14.50</h3>
+                            <button class="btn add-cart" data-id="1" data-name="Belgian Chocolate Truffle"
+                                data-price="14.50" data-img="assets/sweet-1.jpg"
+                                data-description="Velvety dark chocolate ganache layered over a hazelnut praline base."
+                                data-ingredients=" Belgian dark chocolate (70%), cream, butter, hazelnut, sugar, gold leaf"
+                                data-nutrition="420 kcal | 28g Fat | 35g Carbs | 6g Protein"> + ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card">
+                    <div class="image-box">
+                        <span class="rating">⭐ 4.8</span>
+                        <span class="weight">240 g</span>
+                        <img src="assets/sweet-2.jpg">
+                    </div>
+
+                    <div class="content">
+                        <h3 class="dark">Parisian Macaron Box</h3>
+
+                        <p class="dark1">
+                            A curated dozen of hand-piped French macarons in seasonal flavors.
+                        </p>
+
+
+                        <a href="#" class="view-btn" onclick="toggleDetails(event, this)">VIEW DETAILS</a>
+                        <p class="ingredients dark1">
+
+                            Ingredients: Almond flour, egg white, sugar, butter, natural flavorings
+
+                            Nutrition: 85 kcal · 4g fat · 11g carbs · 2g protein (per piece)
+
+                        </p>
+
+                        <hr>
+
+
+
+
+                        <div class="bottom">
+                            <h3 class="dark">$26.00</h3>
+                            <button class="btn add-cart" data-id="2" data-name="Parisian Macaron Box" data-price="26.00"
+                                data-img="assets/sweet-2.jpg"
+                                data-description=" A curated dozen of hand-piped French macarons in seasonal flavors."
+                                data-ingredients="  Almond flour, egg white, sugar, butter, natural flavorings"
+                                data-nutrition="85 kcal | 4g Fat | 11g Carbs | 2g Protein"> + ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card">
+                    <div class="image-box">
+                        <span class="rating">⭐ 4.7</span>
+                        <span class="weight">320 g (4 pcs)</span>
+                        <img src="assets/sweet-3.jpg">
+                    </div>
+
+                    <div class="content">
+                        <h3 class="dark">Strawberry Glazed Donuts</h3>
+
+                        <p class="dark1">
+                            Pillow-soft brioche donuts dipped in fresh strawberry glaze.
+                        </p>
+
+
+                        <a href="#" class="view-btn" onclick="toggleDetails(event, this)">VIEW DETAILS</a>
+                        <p class="ingredients dark1">
+                            Ingredients: Flour, butter, strawberry, sugar, milk, yeast, vanilla
+
+                            Nutrition: 310 kcal · 14g fat · 38g carbs · 5g protein
+                        </p>
+                        <hr>
+
+
+                        <div class="bottom">
+                            <h3 class="dark">$12.00</h3>
+                            <button class="btn add-cart" data-id="3" data-name="Strawberry Glazed Donuts"
+                                data-price="12.00" data-img="assets/sweet-3.jpg"
+                                data-description="  Pillow-soft brioche donuts dipped in fresh strawberry glaze."
+                                data-ingredients=" Flour, butter, strawberry, sugar, milk, yeast, vanilla"
+                                data-nutrition="310 kcal | 14g Fat | 38g Carbs | 5g Protein"> + ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card">
+                    <div class="image-box">
+                        <span class="rating">⭐ 4.9</span>
+                        <span class="weight">220 g</span>
+                        <img src="assets/sweet-4.jpg">
+                    </div>
+
+                    <div class="content">
+                        <h3 class="dark">Classic Italian Tiramisu</h3>
+
+                        <p class="dark1">
+                            Layers of espresso-soaked savoiardi and mascarpone cream.
+                        </p>
+
+
+                        <a href="#" class="view-btn" onclick="toggleDetails(event, this)">VIEW DETAILS</a>
+                        <p class="ingredients dark1">
+                            Ingredients: Mascarpone, espresso, savoiardi, egg, sugar, cocoa, marsala
+                            Nutrition: 380 kcal · 24g fat · 30g carbs · 7g protein
+
+                        </p>
+
+                        <hr>
+
+
+                        <div class="bottom">
+                            <h3 class="dark">$11.50</h3>
+                            <button class="btn add-cart" data-id="4" data-name="Classic Italian Tiramisu"
+                                data-price="11.50" data-img="assets/sweet-4.jpg"
+                                data-description="   Layers of espresso-soaked savoiardi and mascarpone cream."
+                                data-ingredients=" Mascarpone, espresso, savoiardi, egg, sugar, cocoa, marsala"
+                                data-nutrition="380 kcal | 24g Fat | 30g Carbs | 7g Protein"> + ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="sweet-section" id="bakery">
+        <div class="container sweet">
+
+            <div class="section-heading">
+                <div class="section-heading">
+                    <span>BAKERY COLLECTION</span>
+                    <h1 class="dark">Warm Breads & Golden,<br> Pastries</h1>
+
+                    <div class="description-row dark1">
+                        <p>Baked fresh at dawn using heritage flour and slow fermentation.</p>
+                        <div class="line"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="products">
+
+                <div class="card">
+                    <div class="image-box">
+                        <span class="rating">⭐ 4.9</span>
+                        <span class="weight">240 g (4 pcs)</span>
+                        <img src="assets/bakery-1.jpg">
+                    </div>
+
+                    <div class="content">
+                        <h3 class="dark">Butter Croissants</h3>
+
+                        <p class="dark1">
+                            72-hour laminated French butter croissants with a delicate, flaky crumb.
+
+
+                        </p>
+
+
+                        <a href="#" class="view-btn" onclick="toggleDetails(event, this)">VIEW DETAILS</a>
+                        <p class="ingredients dark1">
+                            Ingredients: French flour, AOC butter, milk, yeast, sugar, salt
+
+                            Nutrition: 270 kcal · 16g fat · 26g carbs · 5g protein </p>
+
+
+
+                        <hr>
+
+
+                        <div class="bottom">
+                            <h3 class="dark">$9.50</h3>
+                            <button class="btn add-cart" data-id="5" data-name="Butter Croissants" data-price="9.50"
+                                data-img="assets/bakery-1.jpg"
+                                data-description=" 72-hour laminated French butter croissants with a delicate, flaky crumb."
+                                data-ingredients=" French flour, AOC butter, milk, yeast, sugar, salt"
+                                data-nutrition="270 kcal | 16g Fat | 26g Carbs | 5g Protein"> + ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card">
+                    <div class="image-box">
+                        <span class="rating">⭐ 4.8</span>
+                        <span class="weight">850g</span>
+                        <img src="assets/bakery-2.jpg">
+                    </div>
+
+                    <div class="content">
+                        <h3 class="dark">Artisan Sourdough Loaf</h3>
+
+                        <p class="dark1">
+                            Naturally leavened sourdough with a crackling crust and open, custard-like crumb.
+
+
+                        </p>
+
+
+                        <a href="#" class="view-btn" onclick="toggleDetails(event, this)">VIEW DETAILS</a>
+                        <p class="ingredients dark1">
+                            Ingredients: Heritage wheat flour, water, sea salt, sourdough starter
+
+
+                            Nutrition: 230 kcal · 1g fat · 47g carbs · 8g protein </p>
+                        <hr>
+
+
+                        <div class="bottom">
+                            <h3 class="dark">$8.00</h3>
+                            <button class="btn add-cart" data-id="6" data-name="Artisan Sourdough Loaf"
+                                data-price="8.00" data-img="assets/bakery-2.jpg"
+                                data-description=" Naturally leavened sourdough with a crackling crust and open, custard-like crumb."
+                                data-ingredients="  Heritage wheat flour, water, sea salt, sourdough starter"
+                                data-nutrition="230 kcal | 1g Fat | 47g Carbs | 8g Protein"> + ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card">
+                    <div class="image-box">
+                        <span class="rating">⭐ 4.8</span>
+                        <span class="weight">180 g </span>
+                        <img src="assets/bakery-3.jpg">
+                    </div>
+
+                    <div class="content">
+                        <h3 class="dark">Cinnamon Roll</h3>
+
+                        <p class="dark1">
+                            Warm spiced rolls with a slow-rolled cinnamon swirl and Madagascar vanilla cream cheese
+                            glaze.
+
+
+                        </p>
+
+
+                        <a href="#" class="view-btn" onclick="toggleDetails(event, this)">VIEW DETAILS</a>
+                        <p class="ingredients dark1">
+                            Ingredients: Flour, butter, brown sugar, cinnamon, cream cheese, vanilla
+
+                            Nutrition: 410 kcal · 19g fat · 52g carbs · 6g protein </p>
+
+                        <hr>
+
+
+                        <div class="bottom">
+                            <h3 class="dark">$6.50</h3>
+                            <button class="btn add-cart" data-id="7" data-name="Cinnamon Roll" data-price="6.50"
+                                data-img="assets/bakery-3.jpg" data-description="  Warm spiced rolls with a slow-rolled cinnamon swirl and Madagascar vanilla cream cheese
+                            glaze." data-ingredients="  Flour, butter, brown sugar, cinnamon, cream cheese, vanilla"
+                                data-nutrition=" 410 kcal | 19g Fat | 52g Carbs | 6g Protein"> + ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card">
+                    <div class="image-box">
+                        <span class="rating">⭐ 4.7</span>
+                        <span class="weight">300 g (4pcs)</span>
+                        <img src="assets/bakery-4.jpg">
+                    </div>
+
+                    <div class="content">
+                        <h3 class="dark">Blueberry Crumble Muffins</h3>
+
+                        <p class="dark1">
+                            Buttery muffins bursting with wild blueberries and a golden almond streusel.
+
+
+                        </p>
+
+
+                        <a href="#" class="view-btn" onclick="toggleDetails(event, this)">VIEW DETAILS</a>
+                        <p class="ingredients dark1">
+                            Ingredients: Flour, wild blueberries, butter, sugar, almond, eggs
+                            Nutrition: 340 kcal · 15g fat · 46g carbs · 5g protein </p>
+
+                        <hr>
+
+
+
+                        <div class="bottom">
+                            <h3 class="dark">$10.00</h3>
+                            <button class="btn add-cart" data-id="8" data-name="Blueberry Crumble Muffins"
+                                data-price="10.00" data-img="assets/bakery-4.jpg"
+                                data-description="   Buttery muffins bursting with wild blueberries and a golden almond streusel."
+                                data-ingredients=" Flour, wild blueberries, butter, sugar, almond, eggs"
+                                data-nutrition=" 340 kcal | 15g Fat | 46g Carbs | 5g Protein"> + ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="sweet-section" id="gift-hampers">
+        <div class="container sweet">
+
+            <div class="section-heading">
+                <span>Gift Hampers</span>
+                <h1 class="dark">
+                    Beautifully Wrapped, <br>
+                    Effortlessly Loved
+                </h1>
+
+                <div class="description-row dark1">
+                    <p>Curated edible gifts for every celebration — same-day London delivery.</p>
+                    <div class="line"></div>
+                </div>
+            </div>
+
+            <div class="products">
+
+                <div class="card">
+                    <div class="image-box">
+                        <span class="rating">⭐ 4.9</span>
+                        <span class="weight">240 g (4 pcs)</span>
+                        <img src="assets/hamper-1.jpg">
+                    </div>
+
+                    <div class="content">
+                        <h3 class="dark">The Royal Hamper</h3>
+                        <p class="dark1">
+                            Our signature wicker hamper of macarons, truffles and pastries, finished with a silk ribbon.
+                        </p>
+                        <a href="#" class="view-btn" onclick="toggleDetails(event, this)">VIEW DETAILS</a>
+                        <p class="ingredients dark1">
+                            Ingredients: Assorted: 12 macarons, 9 truffles, 4 mini cakes, artisan chocolate
+                            Nutrition: Calorie info available per item
+                        </p>
+                        <hr>
+                        <div class="bottom">
+                            <h3 class="dark">$89.00</h3>
+                            <button class="btn add-cart" data-id="9" data-name="The Royal Hamper" data-price="89.00"
+                                data-img="assets/hamper-1.jpg"
+                                data-description="    Our signature wicker hamper of macarons, truffles and pastries, finished with a silk ribbon."
+                                data-ingredients=" Assorted: 12 macarons, 9 truffles, 4 mini cakes, artisan chocolate"
+                                data-nutrition="Calorie info available per item"> + ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card">
+                    <div class="image-box">
+                        <span class="rating">⭐ 4.8</span>
+                        <span class="weight">850g</span>
+                        <img src="assets/hamper-2.jpg">
+                    </div>
+
+                    <div class="content">
+                        <h3 class="dark">Maison Truffle Box
+                        </h3>
+
+                        <p class="dark1">
+                            A blush gift box of 16 hand-finished chocolate truffles tied with gold satin.
+
+
+
+
+                        </p>
+                        <a href="#" class="view-btn" onclick="toggleDetails(event, this)">VIEW DETAILS</a>
+                        <p class="ingredients dark1">
+                            Ingredients: 16 assorted truffles: dark, milk, white, praline, hazelnut
+
+                            Nutrition: ~95 kcal per truffle </p>
+                        <hr>
+
+
+                        <div class="bottom">
+                            <h3 class="dark">$48.00</h3>
+                            <button class="btn add-cart" data-id="10" data-name="Maison Truffle Box" data-price="48.00"
+                                data-img="assets/hamper-2.jpg"
+                                data-description=" A blush gift box of 16 hand-finished chocolate truffles tied with gold satin."
+                                data-ingredients=" 16 assorted truffles: dark, milk, white, praline, hazelnut"
+                                data-nutrition="~95 kcal per truffle"> + ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card">
+                    <div class="image-box">
+                        <span class="rating">⭐ 4.8</span>
+                        <span class="weight">180 g </span>
+                        <img src="assets/hamper-3.jpg">
+                    </div>
+
+                    <div class="content">
+                        <h3 class="dark">Bakers Pantry Crate
+                        </h3>
+
+                        <p class="dark1">
+                            A rustic wooden crate of sourdough, croissants, brioche, jams and shortbread.
+
+
+
+
+                        </p>
+
+                        <a href="#" class="view-btn" onclick="toggleDetails(event, this)">VIEW DETAILS</a>
+                        <p class="ingredients dark1">
+                            Ingredients: Assorted: 12 macarons, 9 truffles, 4 mini cakes, artisan chocolate
+
+                            Nutrition: Calorie info available per item
+                        </p>
+
+                        <hr>
+
+
+                        <div class="bottom">
+                            <h3 class="dark">$72.00</h3>
+                            <button class="btn add-cart" data-id="11" data-name="Bakers Pantry Crate" data-price="72.00"
+                                data-img="assets/hamper-3.jpg"
+                                data-description=" A rustic wooden crate of sourdough, croissants, brioche, jams and shortbread."
+                                data-ingredients="  Assorted: 12 macarons, 9 truffles, 4 mini cakes, artisan chocolate"
+                                data-nutrition="Calorie info available per item"> + ADD
+                            </button>
+                        </div>
+                    </div>
+                </div>
+    </section>
+    <section class="testimonial-section">
+        <div class="container testimonial">
+            <div class=" tes text-center mb-5">
+                <p>TESTIMONIALS</p>
+                <h1 class="dark">Loved By Our Guests</h1>
+            </div>
+            <div class="testimonial-card">
+                <div class="quote-icon">
+                    <i class="fa-solid fa-quote-left"></i>
+                </div>
+                <div id="testimonialSlider" class="carousel slide">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active text-center">
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="review-text dark">
+                                "Every bite feels like a love letter. The macarons are pure poetry — I have never tasted
+                                anything more refined in London."
+                            </div>
+                            <div class="profile d-flex justify-content-center align-items-center gap-3">
+                                <img src="assets/pic1.jpg" alt="">
+                                <div class="text-start">
+                                    <h5 class="dark">Amelia Carter</h5>
+                                    <p>Food Critic,Vogue Uk</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item  text-center">
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="review-text dark">
+                                "Three years of weekly orders and still not a single disappointment. The sourdough is
+                                genuinely the best in the city."
+                            </div>
+                            <div class="profile d-flex justify-content-center align-items-center gap-3">
+                                <img src="assets/pic2.jpg" alt="">
+                                <div class="text-start">
+                                    <h5 class="dark">James Whitmore</h5>
+                                    <p>Loyal Customer</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item  text-center">
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="review-text dark">
+                                "We've ordered hampers for 40+ events. Always immaculate packaging, always early, always
+                                extraordinary."
+                            </div>
+                            <div class="profile d-flex justify-content-center align-items-center gap-3">
+                                <img src="assets/pic3.jpg" alt="">
+                                <div class="text-start">
+                                    <h5 class="dark">Priya Sharma</h5>
+                                    <p>Wedding Planner</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item  text-center">
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="review-text dark">
+                                "Their croissants set the benchmark. I send my apprentices here to understand what
+                                lamination should taste like."
+                            </div>
+                            <div class="profile d-flex justify-content-center align-items-center gap-3">
+                                <img src="assets/pic4.jpg" alt="">
+                                <div class="text-start">
+                                    <h5 class="dark">Oliver Bennet</h5>
+                                    <p>Chef ,two star restaurant</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bottom-controls">
+                        <button class="arrow-btn" type="button" data-bs-target="#testimonialSlider"
+                            data-bs-slide="prev">
+                            <i class="fa-solid fa-angle-left"></i>
+
+                        </button>
+                        <div class="carousel-indicator m-0">
+                            <button type="button" data-bs-target="#testimonialSlider" data-bs-slide-to="0"
+                                class="active"></button>
+
+                            <button type="button" data-bs-target="#testimonialSlider" data-bs-slide-to="1"></button>
+
+                            <button type="button" data-bs-target="#testimonialSlider" data-bs-slide-to="2"></button>
+
+                            <button type="button" data-bs-target="#testimonialSlider" data-bs-slide-to="3"></button>
+                        </div>
+                        <button class="arrow-btn" type="button" data-bs-target="#testimonialSlider"
+                            data-bs-slide="next">
+                            <i class="fa-solid fa-angle-right"></i>
+
+                        </button>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+
+    </section>
+    <div class="container" id="contact">
+        <div class="text-center mb-5">
+            <h6 class="f-head mt-3 ">CONTACT US</h6>
+            <h1 class="s-head dark">Visit Our Bakery</h1>
+            <p>We'd love to hear from you. Drop in, write or simply call.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-5">
+                <div class="contact-box2 ">
+                    <div class="d-flex mb-2">
+                        <div class="icon-circle">
+                            <i class="fa-solid fa-location-dot col-sm-5"></i>
+                        </div>
+                        <div class="ms-3">
+                            <h6>ADDRESS</h6>
+                            <p class="dark">47 Marylebone High St,London W1U 5HG,United Kingdom</p>
+                        </div>
+                    </div>
+                    <div class="d-flex mb-2">
+                        <div class="icon-circle">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div class="ms-3">
+                            <h6>EMAIL</h6>
+                            <p class="dark">hello@londonbakers.co.uk</p>
+                        </div>
+                    </div>
+                    <div class="d-flex mb-2">
+                        <div class="icon-circle">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div class="ms-3">
+                            <h6>PHONE</h6>
+                            <p class="dark">+44 20 7946 0123</p>
+                        </div>
+                    </div>
+                    <div class="d-flex gap-3 mt-2 dark">
+                        <a href="https://www.instagram.com/" target="_blank" class="social-icons "><i
+                                class="fa-brands fa-instagram dark"></i></a>
+                        <a href="https://www.facebook.com/" target="_blank" class="social-icons"><i
+                                class="fa-brands fa-facebook dark"></i></a>
+                        <a href="https://www.twitter.com/" target="_blank" class="social-icons"><i
+                                class="fa-brands fa-twitter dark"></i></a>
+
+                    </div>
+                </div>
+
+                <div class="contact-box mt-4 p-0 overflow-hidden">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3616.534049994414!2d67.06268341038457!3d24.981962940293624!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb340e584b891c3%3A0x29b2cbc198ba2dbd!2sAptech%20Computer%20Education%20North%20Karachi%20Center!5e0!3m2!1sen!2s!4v1780838960696!5m2!1sen!2s"
+                        width="700" height="230" style="border:0;" allowfullscreen=""
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+
+
+
+            </div>
+            <div class="col-lg-7">
+                <div class="contact-box">
+                    <h2 class="mb-4 s-head1 dark">Send a Message</h2>
+                    <form action="" id="contactForm">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="" class="form-label">Full Name</label>
+                                <input type="text" class="form-control" id="Name" placeholder="Enter Your Full Name" />
+
+                            </div>
+
+
+                            <div class="col-md-6 mb-3">
+
+                                <label for="" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="Email"
+                                    placeholder="Enter Your Email Address" />
+
+                            </div>
+
+                        </div>
+                        <div class="mb-3">
+
+                            <label for="" class="form-label">Subject</label>
+                            <input type="text" class="form-control" id="Subject"
+                                placeholder="Order Enquiry /custom hamper etc..." />
+                            <div class="mb-3">
+                                <div class="mb-3">
+                                    <label for="" class="form-label">Message</label>
+                                    <textarea class="form-control" id="text-area" rows="6"
+                                        placeholder="Tell us about your order,special requirements or any question you have"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="send-btn btn">
+
+                            <i class="fa-regular fa-paper-plane "></i>
+                            SEND MESSAGE
+                        </button>
+                </div>
+
+            </div>
+
+        </div>
+        </form>
+    </div>
+    </div>
+    </div>
+    </div>
+    <footer class=" text-white pt-5 pb-3 mt-5">
+        <div class="container">
+            <div class="row">
+
+                <div class="  col-md-3 mb-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class=" logo bg-white rounded-3 p-2 me-3">
+                            <img src="assets/logo.png" alt="" class="img-fluid">
+                        </div>
+                        <div>
+                            <h5 class="mb-0 fw-bold">London Bakers</h5>
+                            <small>& SWEETS</small>
+                        </div>
+                    </div>
+                    <p class="mb-4">Crafting moments of sweetness in the heart of London since 1998.
+                    </p>
+                    <div class="d-flex gap-3 mt-4 ">
+                        <a href="https://www.instagram.com/" target="_blank" class="social-icons text-white "><i
+                                class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/" target="_blank" class="social-icons  text-white "><i
+                                class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.twitter.com/" target="_blank" class="social-icons  text-white "><i
+                                class="fa-brands fa-twitter"></i></a>
+
+                    </div>
+
+                </div>
+                <div class="col-md-3 mb-4 ">
+                    <h5 class mb-3>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="text-white text-decoration-none ">Home</a></li>
+                        <li><a href="#about" class="text-white text-decoration-none ">About Us</a></li>
+                        <li><a href="#contact" class="text-white text-decoration-none">Contact</a></li>
+                        <li><a href="#home" class="text-white text-decoration-none ">Career</a></li>
+                        <li><a href="#home" class="text-white text-decoration-none">Press</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4 ">
+                    <h5 class mb-3>Categories</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#sweets" class="text-white text-decoration-none ">Sweets</a></li>
+                        <li><a href="#bakery" class="text-white text-decoration-none ">Bakery</a></li>
+                        <li><a href="#gift-hampers" class="text-white text-decoration-none">Gift Hampers</a></li>
+                        <li><a href="#home" class="text-white text-decoration-none ">Seasonals</a></li>
+                        <li><a href="#home" class="text-white text-decoration-none">Custom Orders</a></li>
+
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5 class="mb-3">Newsletter</h5>
+                    <p>Get fresh recipes and 10% off your first order.</p>
+                    <div class="input-group">
+                        <div class=" gmail mb-3">
+
+                            <input type="email" class="form-control  inp " placeholder="your@email.com " />
+                            <button class="btn btn-warning mt-2 rounded-4">
+                                JOIN
+                            </button>
+
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+                <hr class="line-tag">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-center">
+
+                    <p class="mb-2 mb-md-0 ms-2">
+                        <i class="fa-regular fa-copyright "></i>2026 London Bakers & Sweets. All rights reserved.
+                    </p>
+                    <div>
+                        <a href="" class="text-decoration-none text-white me-3">Privacy</a>
+                        <a href="" class="text-decoration-none text-white me-3">Terms</a>
+                        <a href="" class="text-decoration-none text-white me-3">Cookies</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        </div>
+    </footer>
+
+    </section>
+
+    <script src="index.js"></script>
+    <script>
+        $(document).ready(function () {
+
+            $("#darkTheme").click(function (e) {
+                e.preventDefault();
+                $("body").addClass("dark-theme");
+            });
+
+            $("#lightTheme").click(function (e) {
+                e.preventDefault();
+                $("body").removeClass("dark-theme");
+            });
+
+        });
+        function toggleDetails(event) {
+            event.preventDefault();
+
+            let content = event.target.nextElementSibling;
+            let button = event.target;
+            if (content.style.display === "block") {
+                content.style.display = "none";
+                button.innerText = "VIEW DETAILS";
+                button.style.color = "#808080";
+            } else {
+                content.style.display = "block";
+                button.innerText = "HIDE DETAILS";
+                button.style.color = "#d9c04f";
+            }
+        }
+        $(document).ready(function () {
+            $("#contactForm").submit(function (e) {
+                e.preventDefault()
+
+                if ($("#name").val() == "" ||
+                    $("#Email").val() == "" ||
+                    $("#Subject").val() == "" ||
+                    $("#text-area").val() == ""
+                ) {
+                    alert("Please fill all the fields");
+                }
+                else {
+                    alert("Message sent Successfully");
+                    this.reset();
+                }
+
+            })
+        })
+
+        function updateCartCount() {
+
+            let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+            $("#cart-count").text(cart.length);
+        }
+
+        updateCartCount();
+
+        $(document).on("click", ".add-cart", function () {
+
+            let product = {
+
+                id: $(this).data("id"),
+
+                name: $(this).data("name"),
+
+                price: Number($(this).data("price")),
+
+                img: $(this).data("img"),
+
+                description: $(this).data("description"),
+
+                ingredients: $(this).data("ingredients"),
+
+                nutrition: $(this).data("nutrition"),
+
+                qty: 1
+
+            };
+
+            let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+            let existing = cart.find(item => item.id == product.id);
+
+            if (existing) {
+
+                existing.qty++;
+
+            } else {
+
+                cart.push(product);
+
+            }
+
+            localStorage.setItem("cart", JSON.stringify(cart));
+
+            updateCartCount();
+
+            alert(product.name + " added to cart!");
+
+        });
+
+
+    </script>
+    <script src=" https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
